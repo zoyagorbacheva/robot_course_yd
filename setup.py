@@ -15,6 +15,9 @@ setup(
         # Добавляем launch файлы
         (os.path.join('share', package_name, 'launch'), 
         glob('launch/*.launch.py')),
+        # URDF файлы
+        (os.path.join('share', package_name, 'urdf'), 
+        glob('urdf/*.urdf')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -46,6 +49,10 @@ setup(
         'lidar_simulator = my_robot_controller.lidar_simulator:main',
         'tof_simulator = my_robot_controller.tof_simulator:main',
         'dtof_lidar_simulator = my_robot_controller.dtof_lidar_simulator:main',
+        'static_transform_publisher = my_robot_controller.static_transform_publisher:main',
+        'robot_tf_broadcaster = my_robot_controller.robot_tf_broadcaster:main',
+        'path_publisher = my_robot_controller.path_publisher:main',
+        'odometry_publisher = my_robot_controller.odometry_publisher:main',
     ],
 },
 )
