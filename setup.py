@@ -39,6 +39,13 @@ setup(
         'motor_simulator = my_robot_controller.motor_simulator:main',
         'system_monitor = my_robot_controller.system_monitor:main',
         'temperature_sensor = my_robot_controller.temperature_sensor:main',
+        'imu_simulator = my_robot_controller.imu_simulator:main',
+        'imu_reader = my_robot_controller.imu_reader:main',
+        'encoder_simulator = my_robot_controller.encoder_simulator:main',
+        'wheel_odometry = my_robot_controller.wheel_odometry:main',
+        'lidar_simulator = my_robot_controller.lidar_simulator:main',
+        'tof_simulator = my_robot_controller.tof_simulator:main',
+        'dtof_lidar_simulator = my_robot_controller.dtof_lidar_simulator:main',
     ],
 },
 )
