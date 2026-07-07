@@ -61,6 +61,13 @@ setup(
         'sensor_fusion = my_robot_controller.sensor_fusion:main',
         'imu_simulator_no_noise = my_robot_controller.imu_simulator_no_noise:main',
         'odometry_comparison = my_robot_controller.odometry_comparison:main',
+        'lidar_room_simulator = my_robot_controller.lidar_room_simulator:main',
+        'free_space_detector = my_robot_controller.free_space_detector:main',
+        'lidar_processor = my_robot_controller.lidar_processor:main',
+        'lidar_room_simulator_fixed = my_robot_controller.lidar_room_simulator_fixed:main',
+        'lidar_processor_fixed = my_robot_controller.lidar_processor_fixed:main',
+        'free_space_detector_foxglove = my_robot_controller.free_space_detector_foxglove:main',
+        'nearest_obstacle = my_robot_controller.nearest_obstacle:main',
     ],
 },
 )
