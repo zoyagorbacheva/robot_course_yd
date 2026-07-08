@@ -18,6 +18,8 @@ setup(
         # URDF файлы
         (os.path.join('share', package_name, 'urdf'), 
         glob('urdf/*.urdf')),
+        (os.path.join('share', package_name, 'config'), glob('config/*.yaml')),
+        (os.path.join('share', package_name, 'config'), glob('config/*.rviz')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -68,6 +70,10 @@ setup(
         'lidar_processor_fixed = my_robot_controller.lidar_processor_fixed:main',
         'free_space_detector_foxglove = my_robot_controller.free_space_detector_foxglove:main',
         'nearest_obstacle = my_robot_controller.nearest_obstacle:main',
+        'slam_world_simulator = my_robot_controller.slam_world_simulator:main',
+        'explorer = my_robot_controller.explorer:main',
+        'explorer_room = my_robot_controller.explorer_room:main',
+        'slam_world_simulator_modified = my_robot_controller.slam_world_simulator_modified:main',
     ],
 },
 )
