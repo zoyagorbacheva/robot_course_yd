@@ -74,6 +74,8 @@ setup(
         'explorer = my_robot_controller.explorer:main',
         'explorer_room = my_robot_controller.explorer_room:main',
         'slam_world_simulator_modified = my_robot_controller.slam_world_simulator_modified:main',
+        'stm32_bridge = my_robot_controller.stm32_bridge:main',
+        'stm32_simulator = my_robot_controller.stm32_simulator:main',
     ],
 },
 )

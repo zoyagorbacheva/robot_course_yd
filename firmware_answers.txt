@@ -1,0 +1,29 @@
+Текстовый отчёт по прошивке YDX Rover 1
+
+1. Где настраивается частота PWM для моторов?
+
+Файл: YDX_Rover_1.ioc
+Строки: 253-254 (TIM2.Prescaler=31, TIM2.Period=127)
+Файл: main.c
+Строка: 227 (HAL_TIM_PWM_Start)
+Результат: можно вычислить частоту
+
+2. Как вычисляется скорость колеса в update_encoder_val()?
+
+Файл: stm32f1xx_it.c
+Строка: 263 (TIM3_IRQHandler → track_update_position())
+Файл: YDX_Rover_1.ioc
+Строки: 257-258 (TIM3.Prescaler=31999, TIM3.Period=99)
+Принцип: прерывание 10 Гц (100 мс), скорость = (delta_ticks * scale) / 0.1
+Результат: track_left_speed и track_right_speed в рад/с
+
+3. Какие параметры PI-регулятора можно изменить через UART?
+Файл: encoder.c
+Строки: 228-235
+Параметры:
+  float kp_left          = 2;
+  float kp_right         = 2;
+  float ki_left          = 0.5;
+  float ki_right         = 0.5;
+  float k_vel_rad_left   = 1.6;
+  float k_vel_rad_right  = 2.22916;
